@@ -774,7 +774,7 @@ function App(){
                     <div style={{textAlign:"right",flexShrink:0,marginLeft:10}}>
                       {days!==null&&<div style={{fontSize:11,color:xCol(days),fontWeight:600,marginBottom:6}}>{offer.used?"—":days<=0?"Expired":days===1?"Last day!":days<=7?`${days}d left`:`${days}d`}</div>}
                       {!offer.used&&(
-                        <div style={{display:"flex",gap:4"}}>
+                        <div style={{display:"flex",gap:4}}>
                           <button onClick={()=>setOffers(p=>p.map(o=>o.id===offer.id?{...o,used:true}:o))}
                             style={{fontSize:11,background:"#1a1a1a",border:"1px solid #2a2a2a",borderRadius:8,color:"#555",padding:"4px 10px",cursor:"pointer",fontFamily:"inherit"}}>✓ Used</button>
                         </div>
